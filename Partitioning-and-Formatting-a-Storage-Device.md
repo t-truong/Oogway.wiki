@@ -3,9 +3,9 @@
 This page shows how to partition and format a storage device (HDD/SSD/etc.).
 
 ### TABLE OF CONTENTS
-- [Purpose/Motivation](/partitioning%20and%20Formatting%20a%20Storage%20Device#purposemotivation)
-- [1) Partitioning](/partitioning%20and%20Formatting%20a%20Storage%20Device#1partitioning)
-- [2) Formatting](/partitioning%20and%20Formatting%20a%20Storage%20Device#2formatting)
+- [Purpose/Motivation](#purposemotivation)
+- [1) Partitioning](#1-partitioning)
+- [2) Formatting](#2-formatting)
 
 # Purpose/Motivation
 
