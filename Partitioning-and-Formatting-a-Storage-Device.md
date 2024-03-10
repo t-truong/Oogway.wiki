@@ -28,7 +28,7 @@ Formatting is setting up the partition's file system that determines how data wi
 
 # Identifying Your Device and Its Partitions
 
-`lsblk -o type,name,label,fstype,size,mountpoint,uuid`
+`lsblk -o type,name,label,fstype,fsver,fsavail,size,mountpoint,uuid`
 
 # For Universally Compatible Device
 
@@ -42,17 +42,9 @@ The process below will partition and format to be compatible with Linux, Mac OS,
    - <code>sudo mkfs.exfat -n <b><i><ins>label</ins></i></b> <b><i><ins>partition</ins></i></b></code>
    - <b><i><ins>label</ins></i></b> is user given name for the partition
    - <b><i><ins>partition</ins></i></b> is one of the partitions in `/dev/`
-3) **Enable Compatibility**:
-   - <pre>
-     sudo parted <b><i><ins>device</ins></i></b>
-         set 1 msftdata on
-         q
-     </pre>
 - **Example**:
 <pre>
 sudo cfdisk /dev/sda
-sudo mkfs -n MyLabel /dev/sda1
-sudo parted /dev/sda
-    set 1 msftdata on
-    q
+sudo mkfs.exfat -n MyLabel /dev/sda1
 </pre>
+- **Compatibility Issues**: See [this page](https://unix.stackexchange.com/a/503971) if device is not compatible with Mac OS or Windows
